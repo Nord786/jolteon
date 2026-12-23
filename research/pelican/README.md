@@ -10,9 +10,9 @@ The modelling side held up well: the whole rider is one text file that evaluates
 
 | Gap | What it looked like | Status |
 | --- | --- | --- |
-| No motion blur | Wheels and fast passes strobe, every frame is a sharp still | Branch `feat/motion-blur` |
-| Poses of one Sculta script do not share a vertex layout | Motion blur and morph targets have nothing to interpolate | `--fixed-topology` in the Sculta fork |
-| The camera stops seeing at 1 km, with no way to change it | Stars placed further away disappear | Branch `feat/camera-clip` |
+| No motion blur | Wheels and fast passes strobe, every frame is a sharp still | [Proposed](https://github.com/wrong-nebula/jolteon/pull/40) |
+| Poses of one Sculta script do not share a vertex layout | Motion blur and morph targets have nothing to interpolate | [Proposed](https://github.com/wrong-nebula/sculta/issues/918) |
+| The camera stops seeing at 1 km, with no way to change it | Stars placed further away disappear | [Proposed](https://github.com/wrong-nebula/jolteon/pull/41) |
 | Denoiser and depth of field | Defocused areas get dotted edges, so those shots are rendered without denoising and stay grainy | Open |
 | A thin light beam next to a bright moon | Too noisy at film sample counts; Blender's volumetric headlight has no counterpart in our version | Open |
 | No clouds or night sky | Clouds are solid meshes, the skies are images painted by a separate script | Open |
